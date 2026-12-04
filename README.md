@@ -2,6 +2,10 @@
 
 # Laravel Go Telegram Logger
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-telegram-logger?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-telegram-logger/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-telegram-logger/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-telegram-logger/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-telegram-logger?style=flat-square)](LICENSE.md)
+
 Send [Laravel for Go](https://laravel.com/go) logs to a Telegram chat through a bot. It covers:
 
 - error grouping, plus deduplication with a "repeated N×" summary
